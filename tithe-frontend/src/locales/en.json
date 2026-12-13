@@ -1,0 +1,28 @@
+{
+  "app": { "title": "SDA Tithe Management System", "tagline": "Faithful giving, simply managed" },
+  "common": { "language": "Language", "logout": "Log out", "save": "Save", "cancel": "Cancel", "edit": "Edit", "delete": "Delete", "add": "Add", "actions": "Actions", "loading": "Loading…", "noData": "No records found", "confirmDelete": "Are you sure you want to delete this record?", "name": "Name", "phone": "Phone", "email": "Email", "password": "Password", "optional": "optional", "church": "Church", "date": "Date", "amount": "Amount", "method": "Method", "status": "Status", "receipt": "Receipt", "total": "Total", "district": "District", "sector": "Sector", "member": "Member", "select": "Select…", "leaveBlank": "Leave blank to keep the current password", "recordedBy": "Recorded by", "payer": "Payer" },
+  "auth": { "login": "Log in", "register": "Create account", "role": "I am a", "member": "Member", "church": "Church", "manager": "Tithe Manager", "identifierMember": "Phone number or email", "identifierChurch": "Church name", "identifierManager": "Manager name", "noAccount": "New member?", "haveAccount": "Already have an account?", "registerTitle": "Member registration", "fullName": "Full name", "chooseChurch": "Choose your church", "language": "Preferred language", "welcome": "Welcome" },
+  "tabs": { "pay": "Pay tithe", "history": "My history", "overview": "Overview", "members": "Members", "churches": "Churches", "cash": "Cash payment", "myTithe": "My tithe", "allHistory": "All payments", "churchHistory": "Payment history" },
+  "periods": { "weekly": "Weekly", "monthly": "Monthly", "yearly": "Yearly", "all": "All" },
+  "methods": { "MOMO": "MTN MoMo", "AIRTEL": "Airtel Money", "CARD": "Card", "BANK": "Bank transfer", "CASH": "Cash" },
+  "status": { "SUCCESS": "Paid", "FAILED": "Failed", "PENDING": "Pending" },
+  "pay": { "title": "Pay your tithe", "amountRwf": "Amount (RWF)", "payerPhone": "Mobile money number", "submit": "Pay now", "downloadReceipt": "Download receipt", "success": "Payment successful. Receipt: ", "note": "Simulated gateway: no real money is charged." },
+  "church": { "newMember": "Add member", "editMember": "Edit member", "newChurch": "Add church", "editChurch": "Edit church", "churchName": "Church name" },
+  "manager": { "cashTitle": "Record cash tithe", "cashHelp": "Use this for members who pay in cash.", "ownTitle": "Pay my own tithe" },
+  "stats": { "members": "Members", "week": "This week", "month": "This month", "year": "This year", "churches": "Churches", "allTime": "All time", "growth": "Growth vs last month", "trend": "Monthly trend", "byMethod": "By payment method", "top": "Top contributors", "unpaid": "Not yet paid this month", "ranking": "Church ranking", "allPaid": "Everyone has paid this month 🎉" },
+  "receiptPdf": { "title": "TITHE RECEIPT", "number": "Receipt no.", "date": "Date", "payer": "Received from", "church": "Church", "amount": "Amount", "method": "Payment method", "recordedBy": "Recorded by", "thanks": "Thank you for your faithful giving." },
+  "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"],
+  "codes": {
+    "VALIDATION_ERROR": "Please correct the highlighted fields.", "INVALID_CREDENTIALS": "Wrong login details. Please try again.", "ROLE_INVALID": "Invalid role.", "INVALID_REQUEST": "Invalid request.",
+    "PHONE_EXISTS": "This phone number is already registered.", "EMAIL_EXISTS": "This email is already registered.", "CHURCH_NAME_EXISTS": "A church with this name already exists.",
+    "CHURCH_NOT_FOUND": "Church not found.", "MEMBER_NOT_FOUND": "Member not found.", "MANAGER_NOT_FOUND": "Manager not found.", "TITHE_NOT_FOUND": "Tithe record not found.",
+    "FORBIDDEN": "You are not allowed to do this.", "CASH_NOT_ALLOWED": "Cash cannot be paid online. Please pay through your church or the tithe manager.",
+    "PAYER_PHONE_INVALID": "Enter a valid mobile money number (e.g. 0788123456).", "PAYMENT_FAILED": "The payment failed. Please try again.", "PERIOD_INVALID": "Invalid period.",
+    "DATA_CONFLICT": "This record is linked to other data (e.g. payments) and cannot be removed.", "NETWORK_ERROR": "Cannot reach the server. Check your connection.", "UNKNOWN": "Something went wrong.",
+    "CHURCH_REQUIRED": "Please choose a church.", "PASSWORD_REQUIRED": "Password is required.", "ROLE_REQUIRED": "Please choose a role.", "IDENTIFIER_REQUIRED": "This field is required.",
+    "CHURCH_NAME_REQUIRED": "Church name is required.", "PASSWORD_TOO_SHORT": "Password must be at least 6 characters.", "FULL_NAME_REQUIRED": "Full name is required.",
+    "PHONE_REQUIRED": "Phone number is required.", "PHONE_INVALID": "Invalid phone number (e.g. 0788123456).", "EMAIL_INVALID": "Invalid email address.", "LANGUAGE_INVALID": "Invalid language.",
+    "AMOUNT_REQUIRED": "Amount is required.", "AMOUNT_TOO_SMALL": "Minimum amount is 100 RWF.", "METHOD_REQUIRED": "Please choose a payment method.", "MEMBER_REQUIRED": "Please choose a member.",
+    "PAYMENT_SUCCESS": "Payment successful.", "SAVED": "Saved successfully.", "DELETED": "Deleted.", "REGISTERED": "Account created. You can now log in."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "app": { "title": "Système de Gestion des Dîmes SDA", "tagline": "Donner avec fidélité, gérer simplement" },
+  "common": { "language": "Langue", "logout": "Déconnexion", "save": "Enregistrer", "cancel": "Annuler", "edit": "Modifier", "delete": "Supprimer", "add": "Ajouter", "actions": "Actions", "loading": "Chargement…", "noData": "Aucun enregistrement", "confirmDelete": "Voulez-vous vraiment supprimer cet enregistrement ?", "name": "Nom", "phone": "Téléphone", "email": "E-mail", "password": "Mot de passe", "optional": "facultatif", "church": "Église", "date": "Date", "amount": "Montant", "method": "Mode", "status": "Statut", "receipt": "Reçu", "total": "Total", "district": "District", "sector": "Secteur", "member": "Membre", "select": "Choisir…", "leaveBlank": "Laisser vide pour garder le mot de passe actuel", "recordedBy": "Enregistré par", "payer": "Payeur" },
+  "auth": { "login": "Connexion", "register": "Créer un compte", "role": "Je suis", "member": "Membre", "church": "Église", "manager": "Gestionnaire des dîmes", "identifierMember": "Téléphone ou e-mail", "identifierChurch": "Nom de l'église", "identifierManager": "Nom du gestionnaire", "noAccount": "Nouveau membre ?", "haveAccount": "Vous avez déjà un compte ?", "registerTitle": "Inscription d'un membre", "fullName": "Nom complet", "chooseChurch": "Choisissez votre église", "language": "Langue préférée", "welcome": "Bienvenue" },
+  "tabs": { "pay": "Payer la dîme", "history": "Mon historique", "overview": "Vue d'ensemble", "members": "Membres", "churches": "Églises", "cash": "Paiement en espèces", "myTithe": "Ma dîme", "allHistory": "Tous les paiements", "churchHistory": "Historique des paiements" },
+  "periods": { "weekly": "Hebdomadaire", "monthly": "Mensuel", "yearly": "Annuel", "all": "Tout" },
+  "methods": { "MOMO": "MTN MoMo", "AIRTEL": "Airtel Money", "CARD": "Carte", "BANK": "Virement bancaire", "CASH": "Espèces" },
+  "status": { "SUCCESS": "Payé", "FAILED": "Échoué", "PENDING": "En attente" },
+  "pay": { "title": "Payer votre dîme", "amountRwf": "Montant (RWF)", "payerPhone": "Numéro Mobile Money", "submit": "Payer maintenant", "downloadReceipt": "Télécharger le reçu", "success": "Paiement réussi. Reçu : ", "note": "Passerelle simulée : aucun argent réel n'est débité." },
+  "church": { "newMember": "Ajouter un membre", "editMember": "Modifier le membre", "newChurch": "Ajouter une église", "editChurch": "Modifier l'église", "churchName": "Nom de l'église" },
+  "manager": { "cashTitle": "Enregistrer une dîme en espèces", "cashHelp": "À utiliser pour les membres qui paient en espèces.", "ownTitle": "Payer ma propre dîme" },
+  "stats": { "members": "Membres", "week": "Cette semaine", "month": "Ce mois", "year": "Cette année", "churches": "Églises", "allTime": "Depuis le début", "growth": "Croissance vs mois dernier", "trend": "Tendance mensuelle", "byMethod": "Par mode de paiement", "top": "Meilleurs contributeurs", "unpaid": "Pas encore payé ce mois", "ranking": "Classement des églises", "allPaid": "Tout le monde a payé ce mois 🎉" },
+  "receiptPdf": { "title": "REÇU DE DÎME", "number": "Reçu n°", "date": "Date", "payer": "Reçu de", "church": "Église", "amount": "Montant", "method": "Mode de paiement", "recordedBy": "Enregistré par", "thanks": "Merci pour votre fidélité dans le don." },
+  "months": ["Janvier", "Février", "Mars", "Avril", "Mai", "Juin", "Juillet", "Août", "Septembre", "Octobre", "Novembre", "Décembre"],
+  "codes": {
+    "VALIDATION_ERROR": "Veuillez corriger les champs indiqués.", "INVALID_CREDENTIALS": "Identifiants incorrects. Veuillez réessayer.", "ROLE_INVALID": "Rôle invalide.", "INVALID_REQUEST": "Requête invalide.",
+    "PHONE_EXISTS": "Ce numéro de téléphone est déjà enregistré.", "EMAIL_EXISTS": "Cet e-mail est déjà enregistré.", "CHURCH_NAME_EXISTS": "Une église portant ce nom existe déjà.",
+    "CHURCH_NOT_FOUND": "Église introuvable.", "MEMBER_NOT_FOUND": "Membre introuvable.", "MANAGER_NOT_FOUND": "Gestionnaire introuvable.", "TITHE_NOT_FOUND": "Dîme introuvable.",
+    "FORBIDDEN": "Vous n'êtes pas autorisé à faire cela.", "CASH_NOT_ALLOWED": "Les espèces ne peuvent pas être payées en ligne. Payez via votre église ou le gestionnaire des dîmes.",
+    "PAYER_PHONE_INVALID": "Entrez un numéro Mobile Money valide (ex. 0788123456).", "PAYMENT_FAILED": "Le paiement a échoué. Veuillez réessayer.", "PERIOD_INVALID": "Période invalide.",
+    "DATA_CONFLICT": "Cet enregistrement est lié à d'autres données (ex. paiements) et ne peut pas être supprimé.", "NETWORK_ERROR": "Impossible de joindre le serveur. Vérifiez votre connexion.", "UNKNOWN": "Une erreur est survenue.",
+    "CHURCH_REQUIRED": "Veuillez choisir une église.", "PASSWORD_REQUIRED": "Le mot de passe est obligatoire.", "ROLE_REQUIRED": "Veuillez choisir un rôle.", "IDENTIFIER_REQUIRED": "Ce champ est obligatoire.",
+    "CHURCH_NAME_REQUIRED": "Le nom de l'église est obligatoire.", "PASSWORD_TOO_SHORT": "Le mot de passe doit contenir au moins 6 caractères.", "FULL_NAME_REQUIRED": "Le nom complet est obligatoire.",
+    "PHONE_REQUIRED": "Le numéro de téléphone est obligatoire.", "PHONE_INVALID": "Numéro de téléphone invalide (ex. 0788123456).", "EMAIL_INVALID": "Adresse e-mail invalide.", "LANGUAGE_INVALID": "Langue invalide.",
+    "AMOUNT_REQUIRED": "Le montant est obligatoire.", "AMOUNT_TOO_SMALL": "Le montant minimum est de 100 RWF.", "METHOD_REQUIRED": "Veuillez choisir un mode de paiement.", "MEMBER_REQUIRED": "Veuillez choisir un membre.",
+    "PAYMENT_SUCCESS": "Paiement réussi.", "SAVED": "Enregistré avec succès.", "DELETED": "Supprimé.", "REGISTERED": "Compte créé. Vous pouvez vous connecter."
+  }
+}

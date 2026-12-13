@@ -1,0 +1,28 @@
+{
+  "app": { "title": "Sisitemu yo Gucunga Icyacumi cya SDA", "tagline": "Gutanga neza, gucunga byoroshye" },
+  "common": { "language": "Ururimi", "logout": "Sohoka", "save": "Bika", "cancel": "Reka", "edit": "Hindura", "delete": "Siba", "add": "Ongeraho", "actions": "Ibikorwa", "loading": "Biratunganywa…", "noData": "Nta makuru abonetse", "confirmDelete": "Wemeza ko ushaka gusiba aya makuru?", "name": "Izina", "phone": "Telefone", "email": "Imeri", "password": "Ijambobanga", "optional": "bidategetswe", "church": "Itorero", "date": "Itariki", "amount": "Amafaranga", "method": "Uburyo", "status": "Imimerere", "receipt": "Inyemezabwishyu", "total": "Igiteranyo", "district": "Akarere", "sector": "Umurenge", "member": "Umunyamuryango", "select": "Hitamo…", "leaveBlank": "Reka ubusa kugira ngo ijambobanga risigare uko riri", "recordedBy": "Byanditswe na", "payer": "Uwishyuye" },
+  "auth": { "login": "Injira", "register": "Fungura konti", "role": "Ndi", "member": "Umunyamuryango", "church": "Itorero", "manager": "Umuyobozi w'Icyacumi", "identifierMember": "Telefone cyangwa imeri", "identifierChurch": "Izina ry'itorero", "identifierManager": "Izina ry'umuyobozi", "noAccount": "Uri umunyamuryango mushya?", "haveAccount": "Usanzwe ufite konti?", "registerTitle": "Kwiyandikisha k'umunyamuryango", "fullName": "Amazina yombi", "chooseChurch": "Hitamo itorero ryawe", "language": "Ururimi ukunda", "welcome": "Murakaza neza" },
+  "tabs": { "pay": "Tanga icyacumi", "history": "Amateka yanjye", "overview": "Incamake", "members": "Abanyamuryango", "churches": "Amatorero", "cash": "Kwishyura mu ntoki", "myTithe": "Icyacumi cyanjye", "allHistory": "Ubwishyu bwose", "churchHistory": "Amateka y'ubwishyu" },
+  "periods": { "weekly": "Buri cyumweru", "monthly": "Buri kwezi", "yearly": "Buri mwaka", "all": "Byose" },
+  "methods": { "MOMO": "MTN MoMo", "AIRTEL": "Airtel Money", "CARD": "Ikarita", "BANK": "Kohereza kuri banki", "CASH": "Amafaranga mu ntoki" },
+  "status": { "SUCCESS": "Byishyuwe", "FAILED": "Ntibyakunze", "PENDING": "Biracyategerejwe" },
+  "pay": { "title": "Tanga icyacumi cyawe", "amountRwf": "Amafaranga (RWF)", "payerPhone": "Nimero ya Mobile Money", "submit": "Ishyura ubu", "downloadReceipt": "Manura inyemezabwishyu", "success": "Kwishyura byagenze neza. Inyemezabwishyu: ", "note": "Ubwishyu bw'igerageza: nta mafaranga nyayo akurwaho." },
+  "church": { "newMember": "Ongeraho umunyamuryango", "editMember": "Hindura umunyamuryango", "newChurch": "Ongeraho itorero", "editChurch": "Hindura itorero", "churchName": "Izina ry'itorero" },
+  "manager": { "cashTitle": "Andika icyacumi cyatanzwe mu ntoki", "cashHelp": "Koresha ibi ku banyamuryango bishyura mu ntoki.", "ownTitle": "Ishyura icyacumi cyanjye" },
+  "stats": { "members": "Abanyamuryango", "week": "Iki cyumweru", "month": "Uku kwezi", "year": "Uyu mwaka", "churches": "Amatorero", "allTime": "Kuva byatangira", "growth": "Izamuka ugereranyije n'ukwezi gushize", "trend": "Uko bigenda buri kwezi", "byMethod": "Ku buryo bwo kwishyura", "top": "Abatanze byinshi", "unpaid": "Batarishyura uku kwezi", "ranking": "Urutonde rw'amatorero", "allPaid": "Bose bishyuye uku kwezi 🎉" },
+  "receiptPdf": { "title": "INYEMEZABWISHYU Y'ICYACUMI", "number": "Nomero", "date": "Itariki", "payer": "Yakiriwe kuri", "church": "Itorero", "amount": "Amafaranga", "method": "Uburyo bwo kwishyura", "recordedBy": "Byanditswe na", "thanks": "Murakoze gutanga mu budahemuka." },
+  "months": ["Mutarama", "Gashyantare", "Werurwe", "Mata", "Gicurasi", "Kamena", "Nyakanga", "Kanama", "Nzeri", "Ukwakira", "Ugushyingo", "Ukuboza"],
+  "codes": {
+    "VALIDATION_ERROR": "Nyamuneka reba ibyanditswe nabi.", "INVALID_CREDENTIALS": "Amakuru yo kwinjira siyo. Ongera ugerageze.", "ROLE_INVALID": "Uruhare rutemewe.", "INVALID_REQUEST": "Ibyasabwe ntibyemewe.",
+    "PHONE_EXISTS": "Iyi telefone isanzwe yanditswe.", "EMAIL_EXISTS": "Iyi imeri isanzwe yanditswe.", "CHURCH_NAME_EXISTS": "Iri zina ry'itorero risanzwe ririho.",
+    "CHURCH_NOT_FOUND": "Itorero ntiribonetse.", "MEMBER_NOT_FOUND": "Umunyamuryango ntabonetse.", "MANAGER_NOT_FOUND": "Umuyobozi ntabonetse.", "TITHE_NOT_FOUND": "Icyacumi ntikibonetse.",
+    "FORBIDDEN": "Ntabwo wemerewe gukora ibi.", "CASH_NOT_ALLOWED": "Amafaranga mu ntoki ntashobora kwishyurwa kuri murandasi. Yishyure ku itorero cyangwa ku muyobozi w'icyacumi.",
+    "PAYER_PHONE_INVALID": "Shyiramo nimero ya Mobile Money yemewe (urugero 0788123456).", "PAYMENT_FAILED": "Kwishyura ntibyakunze. Ongera ugerageze.", "PERIOD_INVALID": "Igihe kitemewe.",
+    "DATA_CONFLICT": "Aya makuru afitanye isano n'andi (urugero ubwishyu) ntashobora gusibwa.", "NETWORK_ERROR": "Ntibishoboka kugera kuri seriveri. Genzura interineti.", "UNKNOWN": "Habaye ikibazo kitazwi.",
+    "CHURCH_REQUIRED": "Hitamo itorero.", "PASSWORD_REQUIRED": "Ijambobanga rirakenewe.", "ROLE_REQUIRED": "Hitamo uruhare.", "IDENTIFIER_REQUIRED": "Uzuza aya makuru.",
+    "CHURCH_NAME_REQUIRED": "Izina ry'itorero rirakenewe.", "PASSWORD_TOO_SHORT": "Ijambobanga rigomba kuba nibura inyuguti 6.", "FULL_NAME_REQUIRED": "Amazina arakenewe.",
+    "PHONE_REQUIRED": "Telefone irakenewe.", "PHONE_INVALID": "Nimero ya telefone si yo (urugero 0788123456).", "EMAIL_INVALID": "Imeri si yo.", "LANGUAGE_INVALID": "Ururimi rutemewe.",
+    "AMOUNT_REQUIRED": "Amafaranga arakenewe.", "AMOUNT_TOO_SMALL": "Amafaranga make ni 100 RWF.", "METHOD_REQUIRED": "Hitamo uburyo bwo kwishyura.", "MEMBER_REQUIRED": "Hitamo umunyamuryango.",
+    "PAYMENT_SUCCESS": "Kwishyura byagenze neza.", "SAVED": "Byabitswe neza.", "DELETED": "Byasibwe.", "REGISTERED": "Konti yafunguwe. Ushobora kwinjira."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "app": { "title": "Mfumo wa Usimamizi wa Zaka wa SDA", "tagline": "Utoaji wa uaminifu, usimamizi rahisi" },
+  "common": { "language": "Lugha", "logout": "Toka", "save": "Hifadhi", "cancel": "Ghairi", "edit": "Hariri", "delete": "Futa", "add": "Ongeza", "actions": "Vitendo", "loading": "Inapakia…", "noData": "Hakuna rekodi", "confirmDelete": "Una uhakika unataka kufuta rekodi hii?", "name": "Jina", "phone": "Simu", "email": "Barua pepe", "password": "Nenosiri", "optional": "si lazima", "church": "Kanisa", "date": "Tarehe", "amount": "Kiasi", "method": "Njia", "status": "Hali", "receipt": "Risiti", "total": "Jumla", "district": "Wilaya", "sector": "Tarafa", "member": "Mwanachama", "select": "Chagua…", "leaveBlank": "Acha wazi ili kubaki na nenosiri la sasa", "recordedBy": "Imeandikwa na", "payer": "Mlipaji" },
+  "auth": { "login": "Ingia", "register": "Fungua akaunti", "role": "Mimi ni", "member": "Mwanachama", "church": "Kanisa", "manager": "Msimamizi wa Zaka", "identifierMember": "Namba ya simu au barua pepe", "identifierChurch": "Jina la kanisa", "identifierManager": "Jina la msimamizi", "noAccount": "Mwanachama mpya?", "haveAccount": "Tayari una akaunti?", "registerTitle": "Usajili wa mwanachama", "fullName": "Majina kamili", "chooseChurch": "Chagua kanisa lako", "language": "Lugha unayopendelea", "welcome": "Karibu" },
+  "tabs": { "pay": "Lipa zaka", "history": "Historia yangu", "overview": "Muhtasari", "members": "Wanachama", "churches": "Makanisa", "cash": "Malipo ya pesa taslimu", "myTithe": "Zaka yangu", "allHistory": "Malipo yote", "churchHistory": "Historia ya malipo" },
+  "periods": { "weekly": "Kila wiki", "monthly": "Kila mwezi", "yearly": "Kila mwaka", "all": "Zote" },
+  "methods": { "MOMO": "MTN MoMo", "AIRTEL": "Airtel Money", "CARD": "Kadi", "BANK": "Uhamisho wa benki", "CASH": "Pesa taslimu" },
+  "status": { "SUCCESS": "Imelipwa", "FAILED": "Imeshindwa", "PENDING": "Inasubiri" },
+  "pay": { "title": "Lipa zaka yako", "amountRwf": "Kiasi (RWF)", "payerPhone": "Namba ya pesa za simu", "submit": "Lipa sasa", "downloadReceipt": "Pakua risiti", "success": "Malipo yamefanikiwa. Risiti: ", "note": "Mfumo wa majaribio: hakuna pesa halisi inayotozwa." },
+  "church": { "newMember": "Ongeza mwanachama", "editMember": "Hariri mwanachama", "newChurch": "Ongeza kanisa", "editChurch": "Hariri kanisa", "churchName": "Jina la kanisa" },
+  "manager": { "cashTitle": "Rekodi zaka ya pesa taslimu", "cashHelp": "Tumia hii kwa wanachama wanaolipa kwa pesa taslimu.", "ownTitle": "Lipa zaka yangu" },
+  "stats": { "members": "Wanachama", "week": "Wiki hii", "month": "Mwezi huu", "year": "Mwaka huu", "churches": "Makanisa", "allTime": "Tangu mwanzo", "growth": "Ukuaji ikilinganishwa na mwezi uliopita", "trend": "Mwenendo wa kila mwezi", "byMethod": "Kwa njia ya malipo", "top": "Watoaji wakubwa", "unpaid": "Hawajalipa mwezi huu", "ranking": "Orodha ya makanisa", "allPaid": "Wote wamelipa mwezi huu 🎉" },
+  "receiptPdf": { "title": "RISITI YA ZAKA", "number": "Risiti namba", "date": "Tarehe", "payer": "Imepokelewa kutoka kwa", "church": "Kanisa", "amount": "Kiasi", "method": "Njia ya malipo", "recordedBy": "Imeandikwa na", "thanks": "Asante kwa utoaji wako wa uaminifu." },
+  "months": ["Januari", "Februari", "Machi", "Aprili", "Mei", "Juni", "Julai", "Agosti", "Septemba", "Oktoba", "Novemba", "Desemba"],
+  "codes": {
+    "VALIDATION_ERROR": "Tafadhali sahihisha sehemu zilizoonyeshwa.", "INVALID_CREDENTIALS": "Taarifa za kuingia si sahihi. Jaribu tena.", "ROLE_INVALID": "Nafasi si sahihi.", "INVALID_REQUEST": "Ombi si sahihi.",
+    "PHONE_EXISTS": "Namba hii ya simu tayari imesajiliwa.", "EMAIL_EXISTS": "Barua pepe hii tayari imesajiliwa.", "CHURCH_NAME_EXISTS": "Kanisa lenye jina hili tayari lipo.",
+    "CHURCH_NOT_FOUND": "Kanisa halijapatikana.", "MEMBER_NOT_FOUND": "Mwanachama hajapatikana.", "MANAGER_NOT_FOUND": "Msimamizi hajapatikana.", "TITHE_NOT_FOUND": "Rekodi ya zaka haijapatikana.",
+    "FORBIDDEN": "Huruhusiwi kufanya hivi.", "CASH_NOT_ALLOWED": "Pesa taslimu haiwezi kulipwa mtandaoni. Tafadhali lipa kupitia kanisa lako au msimamizi wa zaka.",
+    "PAYER_PHONE_INVALID": "Weka namba sahihi ya pesa za simu (mf. 0788123456).", "PAYMENT_FAILED": "Malipo yameshindwa. Tafadhali jaribu tena.", "PERIOD_INVALID": "Kipindi si sahihi.",
+    "DATA_CONFLICT": "Rekodi hii inahusiana na data nyingine (mf. malipo) na haiwezi kufutwa.", "NETWORK_ERROR": "Seva haipatikani. Angalia mtandao wako.", "UNKNOWN": "Kuna tatizo limetokea.",
+    "CHURCH_REQUIRED": "Tafadhali chagua kanisa.", "PASSWORD_REQUIRED": "Nenosiri linahitajika.", "ROLE_REQUIRED": "Tafadhali chagua nafasi.", "IDENTIFIER_REQUIRED": "Sehemu hii inahitajika.",
+    "CHURCH_NAME_REQUIRED": "Jina la kanisa linahitajika.", "PASSWORD_TOO_SHORT": "Nenosiri liwe na angalau herufi 6.", "FULL_NAME_REQUIRED": "Majina kamili yanahitajika.",
+    "PHONE_REQUIRED": "Namba ya simu inahitajika.", "PHONE_INVALID": "Namba ya simu si sahihi (mf. 0788123456).", "EMAIL_INVALID": "Barua pepe si sahihi.", "LANGUAGE_INVALID": "Lugha si sahihi.",
+    "AMOUNT_REQUIRED": "Kiasi kinahitajika.", "AMOUNT_TOO_SMALL": "Kiasi cha chini ni RWF 100.", "METHOD_REQUIRED": "Tafadhali chagua njia ya malipo.", "MEMBER_REQUIRED": "Tafadhali chagua mwanachama.",
+    "PAYMENT_SUCCESS": "Malipo yamefanikiwa.", "SAVED": "Imehifadhiwa.", "DELETED": "Imefutwa.", "REGISTERED": "Akaunti imefunguliwa. Sasa unaweza kuingia."
+  }
+}
